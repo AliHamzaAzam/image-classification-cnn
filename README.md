@@ -1,6 +1,6 @@
 # CNN Image Classification on CIFAR-10
 
-A Convolutional Neural Network (CNN) implementation for image classification using the CIFAR-10 dataset with PyTorch.
+A Convolutional Neural Network (CNN) implementation for image classification using the [CIFAR-10](https://huggingface.co/datasets/uoft-cs/cifar10) dataset with PyTorch.
 
 ## Features
 
